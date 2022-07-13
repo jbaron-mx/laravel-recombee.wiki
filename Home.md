@@ -1,1 +1,5 @@
-Welcome to the laravel-recombee wiki!
+![](https://banners.beyondco.de/Laravel%20Recombee.png?theme=light&packageManager=composer+require&packageName=jbaron-mx%2Flaravel-recombee&pattern=architect&style=style_1&description=Seamless+integration+of+AI-powered+recommendations&md=1&showWatermark=0&fontSize=100px&images=https%3A%2F%2Flaravel.com%2Fimg%2Flogomark.min.svg)
+
+[Recombee](https://www.recombee.com/) is an AI-powered recommendation engine that delivers amazing user experiences with recommendations based on users' behavior and interests.
+
+This package is a [Recombee PHP SDK](https://github.com/Recombee/php-api-client) wrapper for Laravel. It provides an expressive fluent API to seamlessly integrate personalized recommendations into your application in the Laravel way. Heavily inspired in [Laravel Scout](https://github.com/laravel/scout/).
